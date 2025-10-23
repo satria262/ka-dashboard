@@ -1,0 +1,20 @@
+body {
+}
+::-webkit-scrollbar {
+    width: 0;
+}
+.outer {
+    background-color: red;
+    display: flex;
+}
+.btw {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+.hehe {
+    width: 20%;
+}
+#john {
+    font-family: "Roboto", sans-serif;
+}       
